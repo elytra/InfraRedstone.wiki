@@ -6,7 +6,7 @@ maven {
 ```
 Then, in your build.gradle dependencies, add:
 ```gradle
-deobfCompile 'com.elytradev.infraredstone-1.12.2-1.0.93'
+deobfCompile 'com.elytradev.infraredstone:1.12.2-1.0.93'
 ```
 Lastly, run `gradlew setupDecompWorkspace` from your command line, and InfraRedstone should be ready to develop with!
 
