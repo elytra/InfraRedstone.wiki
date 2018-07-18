@@ -10,4 +10,5 @@ deobfCompile 'com.elytradev.infraredstone:1.12.2-1.0.93'
 ```
 Lastly, run `gradlew setupDecompWorkspace` from your command line, and InfraRedstone should be ready to develop with!
 
-Note: InfraRedstone maven builds are versioned per-commit. To see the latest build number, visit [the Elytra maven](https://repo.elytradev.com/com/elytradev/infraredstone/).
+Note: InfraRedstone maven builds are versioned per-commit. To see the latest build number, check the maven badge:
+![Maven version](https://img.shields.io/maven-metadata/v/https/repo.elytradev.com/com/elytradev/infraredstone/maven-metadata.xml.svg)
