@@ -1,12 +1,11 @@
-Currently, InfraRedstone is not accessible in a maven, though that may change. To add InfraRedstone to a project, first create a /libs folder in your development environment and add the InfraRedstone .jar to it. In your build.gradle repositories, add: 
-
+InfraRedstone is hosted on the Elytra maven. To add InfraRedstone to a project, add this to your repositories in build.gradle: 
 ```gradle
-flatDir {
-    dirs 'libs'
+maven {
+    url 'https://repo.elytradev.com/'
 }
 ```
-Lastly, in your build.gradle dependencies, add:
+Then, in your build.gradle dependencies, add:
 ```gradle
-compile name: 'InfraRedstone-<version>'
+deobfCompile 'com.elytradev.infraredstone-<minecraft version>-<InfraRedstone version>'
 ```
-Then, run `gradlew setupDecompWorkspace` from your command line, and InfraRedstone should be ready to develop with!
+Lastly, run `gradlew setupDecompWorkspace` from your command line, and InfraRedstone should be ready to develop with!
