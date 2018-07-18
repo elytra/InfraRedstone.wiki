@@ -1,1 +1,0 @@
-![](http://bbkr.space/assets/infraredstone/Strong_Power.png)
