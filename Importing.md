@@ -7,6 +7,6 @@ flatDir {
 ```
 Lastly, in your build.gradle dependencies, add:
 ```gradle
-compile name: 'infraredstone-<version>'
+compile name: 'InfraRedstone-<version>'
 ```
 Then, run `gradlew setupDecompWorkspace` from your command line, and InfraRedstone should be ready to develop with!
