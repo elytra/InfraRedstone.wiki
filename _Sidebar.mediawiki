@@ -22,6 +22,8 @@
 
 [[Quartz Oscillator]]
 
+[[Encoder]]
+
 [[Shifter]]
 
 [[Multimeter]]
