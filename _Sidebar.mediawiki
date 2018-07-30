@@ -33,3 +33,5 @@
 [[Importing]]
 
 [[Interfaces]]
+
+[[Encoder Guidelines]]
