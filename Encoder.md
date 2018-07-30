@@ -1,4 +1,4 @@
-![](bbkr.space/assets/infraredstone/Encoder.png)
+![](http://bbkr.space/assets/infraredstone/Encoder.png)
 
 The Encoder acts similar to a vanilla comparator, with some altered capabilities. Like a comparator, the Encoder should be placed with the back facing towards an inventory or other Encoder-compatible block. The Encoder will output a signal based on the block it's scanning. The scanning process goes as follows, with items higher on the list having higher priority:
 
